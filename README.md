@@ -2,7 +2,7 @@
 
 Reconnaissance de huit types d'occupation du sol à partir de données satellitaires. Des réseaux de neurones sont comparés à Random Forest, SVM et XGBoost sur 1 000 points.
 
-[Rapport](rapport/rapport.pdf) · [Notebook](notebook/Projet_ANN_Yakro.ipynb)
+📄 [Rapport](rapport/rapport.pdf) · 📓 [Notebook](notebook/Projet_ANN_Yakro.ipynb)
 
 ## Résultats
 
@@ -43,3 +43,5 @@ Python · Keras · scikit-learn · XGBoost · pandas
 
 ZINTA Arthur Ange Emmanuel · IRIE Bi Sehoue · KANTE Vazoumana  
 Master 2 Data Science & IA, Université Félix Houphouët-Boigny
+
+Données : fichier fourni dans le cadre du cours, non redistribué
