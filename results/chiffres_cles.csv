@@ -1,0 +1,21 @@
+,0
+Référence naïve (majoritaire) — test Macro-F1,0.09375
+ANN référence — val Macro-F1 (moy.),0.42132629884198297
+ANN référence — test Macro-F1 (moy.),0.34491947923802596
+ANN final — test Macro-F1 (moy. 5 graines),0.32285429811905214
+ANN final — test Macro-F1 (é.-t. 5 graines),0.03323298274261468
+ANN final — test Accuracy (moy. 5 graines),0.5666666666666667
+"ANN final (graine 0, sauvegardé) — test Macro-F1",0.3512336788262216
+Random Forest — test Macro-F1,0.36916245574621104
+SVM (RBF) — test Macro-F1,0.27817292585996856
+XGBoost — test Macro-F1,0.37605550885602035
+E9 Stratifiée répétée (5×3) — ANN final Macro-F1 (moy.),0.35489550735891395
+E9 Stratifiée répétée (5×3) — ANN référence Macro-F1 (moy.),0.35103776427458233
+E9 Stratifiée répétée (5×3) — Random Forest Macro-F1 (moy.),0.4080096829455361
+E9 Stratifiée répétée (5×3) — SVM (RBF) Macro-F1 (moy.),0.35375160824690594
+E9 Stratifiée répétée (5×3) — XGBoost Macro-F1 (moy.),0.39419743805758894
+E9 Blocs spatiaux (5 plis) — ANN final Macro-F1 (moy.),0.2655836883790671
+E9 Blocs spatiaux (5 plis) — ANN référence Macro-F1 (moy.),0.20649699991126128
+E9 Blocs spatiaux (5 plis) — Random Forest Macro-F1 (moy.),0.3028771043230495
+E9 Blocs spatiaux (5 plis) — SVM (RBF) Macro-F1 (moy.),0.22214489088519915
+E9 Blocs spatiaux (5 plis) — XGBoost Macro-F1 (moy.),0.2874452327168807

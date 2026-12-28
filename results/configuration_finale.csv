@@ -1,0 +1,26 @@
+,0
+configuration_finale,Meilleure config. isolée en CV : Batch Normalization
+hidden,64-32
+activation,relu
+batchnorm,True
+dropout,0.0
+optimizer,adam
+lr,0.001
+momentum,0.0
+weight_decay,0.0
+l2,0.0
+batch_size,32
+max_epochs,300
+early_stopping,False
+patience,30
+reduce_lr,False
+loss,ce
+label_smoothing,0.1
+focal_gamma,2.0
+class_weight,False
+resampling,
+variables,"B1,B2,B3,B4,B5,B6,B7,B8,B9,B10,NDVI,EVI,NDRE,SAVI,NDMI,NDWI,MSI,BSI,BI"
+graine,0
+choix_validation_simple,"{'A': 'ANN-2 (64-32)', 'A_batch': 'batch 32', 'B': 'SGD+Momentum 0,5 lr=0,01', 'C': 'GELU', 'C_loss': 'Entropie croisée', 'D': 'Dropout 0,4', 'E': 'Sans correction', 'F': 'F3 : bandes + indices'}"
+choix_validation_croisee,"{'A': 'ANN-2 (64-32)', 'A_batch': 'batch 32', 'B': 'Adam lr=1e-3', 'C': 'GELU', 'C_loss': 'Entropie croisée', 'D': 'Batch Normalization', 'E': 'Suréchantillonnage aléatoire', 'F': 'F3 : bandes + indices'}"
+params_classiques,"{'Random Forest': {'class_weight': 'balanced_subsample', 'max_depth': 15, 'max_features': 'sqrt', 'min_samples_leaf': 3}, 'SVM (RBF)': {'C': 10, 'class_weight': None, 'gamma': 0.1}, 'XGBoost': {'balanced': True, 'learning_rate': 0.05, 'max_depth': 3, 'min_child_weight': 1}}"

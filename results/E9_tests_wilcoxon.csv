@@ -1,0 +1,9 @@
+schema,comparaison,diff_moyenne,p_value,plis_gagnes,n_plis
+Blocs spatiaux (5 plis),ANN final vs ANN référence,0.05908668846780585,0.0625,5,5
+Blocs spatiaux (5 plis),ANN final vs Random Forest,-0.03729341594398232,0.0625,0,5
+Blocs spatiaux (5 plis),ANN final vs SVM (RBF),0.04343879749386799,0.0625,5,5
+Blocs spatiaux (5 plis),ANN final vs XGBoost,-0.021861544337813593,0.3125,1,5
+Stratifiée répétée (5×3),ANN final vs ANN référence,0.0038577430843316405,0.638671875,8,15
+Stratifiée répétée (5×3),ANN final vs Random Forest,-0.053114175586622084,0.00018310546875,1,15
+Stratifiée répétée (5×3),ANN final vs SVM (RBF),0.0011438991120080475,0.803955078125,7,15
+Stratifiée répétée (5×3),ANN final vs XGBoost,-0.03930193069867498,0.00201416015625,2,15

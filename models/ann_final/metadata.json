@@ -1,0 +1,60 @@
+{
+  "framework": "keras 3.15.1",
+  "config": {
+    "hidden": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "batchnorm": true,
+    "dropout": 0.0,
+    "optimizer": "adam",
+    "lr": 0.001,
+    "momentum": 0.0,
+    "weight_decay": 0.0,
+    "l2": 0.0,
+    "batch_size": 32,
+    "max_epochs": 300,
+    "early_stopping": false,
+    "patience": 30,
+    "reduce_lr": false,
+    "loss": "ce",
+    "label_smoothing": 0.1,
+    "focal_gamma": 2.0,
+    "class_weight": false,
+    "resampling": null
+  },
+  "features": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B9",
+    "B10",
+    "NDVI",
+    "EVI",
+    "NDRE",
+    "SAVI",
+    "NDMI",
+    "NDWI",
+    "MSI",
+    "BSI",
+    "BI"
+  ],
+  "class_names": [
+    "Forest",
+    "Coffee and Cocoa",
+    "Rubber and Other Crops",
+    "Savannas",
+    "Water Bodies",
+    "Wetlands",
+    "Human Infrastructure and Settlements",
+    "Bare Soil and Rock Outcrops"
+  ],
+  "n_in": 19,
+  "n_out": 8
+}
