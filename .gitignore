@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Données non redistribuées
+data/*.xlsx
+
+# Figures régénérées par le notebook
+/figures/
